@@ -3,7 +3,7 @@
 /*
  * api_endpoints.h - Make Tax Digital - API
  *
- * Copyright (C) 2025		Andrew Clayton <ac@sigsegv.uk>
+ * Copyright (C) 2025 - 2026		Andrew Clayton <ac@sigsegv.uk>
  */
 
 #ifndef _API_ENDPOINTS_H_
@@ -61,7 +61,7 @@ static const struct api_def_val {
 		.scope		= MTD_API_SCOPE_SA,
 	},
 	[MTD_EP_API_ICAL] = {
-		.api_version	= "8.0",
+		.api_version	= "9.0",
 		.name		= "Individual Calculations",
 		.authz		= AUTHZ_USER,
 		.scope		= MTD_API_SCOPE_SA,
@@ -457,12 +457,38 @@ static const struct {
 		.method	= M_GET,
 		.api	= MTD_EP_API_ICAL,
 	},
+	[MTD_API_EP_ICAL_GET_TLS] = {
+		.epstr	= "MTD_API_EP_ICAL_GET_TLS",
+		.tmpl	= "/individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}/tax-liability-summary",
+		.method	= M_GET,
+		.api	= MTD_EP_API_ICAL,
+	},
 	/* Final Declaration */
 	[MTD_API_EP_ICAL_FINAL_DECLARATION] = {
 		.epstr	= "MTD_API_EP_ICAL_FINAL_DECLARATION",
 		.tmpl	= "/individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}/{calculationType}",
 		.method	= M_POST,
 		.ctype	= CONTENT_TYPE_NONE,
+		.api	= MTD_EP_API_ICAL,
+	},
+	/* Retrieve Provisional Figures Information */
+	[MTD_API_EP_ICAL_PFI_GET] = {
+		.epstr	= "MTD_API_EP_ICAL_PFI_GET",
+		.tmpl	= "/individuals/calculations/{nino}/provisional-figures/{taxYear}",
+		.method = M_GET,
+		.api	= MTD_EP_API_ICAL,
+	},
+	[MTD_API_EP_ICAL_PFI_AMEND] = {
+		.epstr	= "MTD_API_EP_ICAL_PFI_AMEND",
+		.tmpl	= "/individuals/calculations/{nino}/provisional-figures/{taxYear}",
+		.method = M_PUT,
+		.ctype	= CONTENT_TYPE_JSON,
+		.api	= MTD_EP_API_ICAL,
+	},
+	[MTD_API_EP_ICAL_PFI_DELETE] = {
+		.epstr	= "MTD_API_EP_ICAL_PFI_DELETE",
+		.tmpl	= "/individuals/calculations/{nino}/provisional-figures/{taxYear}",
+		.method = M_DELETE,
 		.api	= MTD_EP_API_ICAL,
 	},
 

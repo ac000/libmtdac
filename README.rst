@@ -28,7 +28,7 @@ API							Version
 `Business Income Source Summary`_			3.0
 `Business Source Adjustable Summary`_			7.0
 `CIS Deductions`_					3.0
-`Individual Calculations`_				8.0
+`Individual Calculations`_				9.0
 `Individuals Capital Gains Income`_			3.0
 `Individuals Charges`_					3.0
 `Individuals Disclosures`_				2.0

@@ -34,9 +34,9 @@ CIS Deductions 3.0
 
 https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/cis-deductions-api/3.0/oas/page
 
-Individual Calculations 8.0
+Individual Calculations 9.0
 
-https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/8.0/oas/page
+https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/9.0/oas/page
 
 Individuals Capital Gains Income 3.0
 

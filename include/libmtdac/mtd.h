@@ -574,8 +574,13 @@ enum mtd_api_endpoint {
 	MTD_API_EP_ICAL_TRIGGER,
 	MTD_API_EP_ICAL_LIST,
 	MTD_API_EP_ICAL_GET,
+	MTD_API_EP_ICAL_GET_TLS,
 	/* Final Declaration */
 	MTD_API_EP_ICAL_FINAL_DECLARATION,
+	/* Retrieve Provisional Figures Information */
+	MTD_API_EP_ICAL_PFI_GET,
+	MTD_API_EP_ICAL_PFI_AMEND,
+	MTD_API_EP_ICAL_PFI_DELETE,
 
 	/* Individuals Capital Gains Income - Residential Property Disposals */
 	MTD_API_EP_ICGI_RPD_N_PPD_GET,
