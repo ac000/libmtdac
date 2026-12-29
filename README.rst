@@ -38,7 +38,7 @@ API							Version
 `Individuals Foreign Income`_				2.0
 `Individuals Insurance Policies Income`_		2.0
 `Individuals Losses`_					7.0
-`Individuals Other Income`_				2.0
+`Individuals Other Income`_				3.0
 `Individuals Pensions Income`_				2.0
 `Individuals Reliefs`_					3.0
 `Individuals Savings Income`_				2.0

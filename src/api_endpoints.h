@@ -115,7 +115,7 @@ static const struct api_def_val {
 		.scope		= MTD_API_SCOPE_SA,
 	},
 	[MTD_EP_API_IOI] = {
-		.api_version	= "2.0",
+		.api_version	= "3.0",
 		.name		= "Individuals Other Income",
 		.authz		= AUTHZ_USER,
 		.scope		= MTD_API_SCOPE_SA,

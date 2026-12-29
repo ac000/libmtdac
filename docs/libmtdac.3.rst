@@ -74,9 +74,9 @@ Individuals Losses 7.0
 
 https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/7.0/oas/page
 
-Individuals Other Income 2.0
+Individuals Other Income 3.0
 
-https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-other-income-api/2.0/oas/page
+https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-other-income-api/3.0/oas/page
 
 Individuals Pensions Income 2.0
 
