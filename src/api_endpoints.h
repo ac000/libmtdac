@@ -192,6 +192,12 @@ static const struct api_def_val {
 		.authz		= AUTHZ_USER,
 		.scope		= MTD_API_SCOPE_SA,
 	},
+	[MTD_EP_API_SI] = {
+		.api_version	= "1.0",
+		.name		= "Supplementary Information",
+		.authz		= AUTHZ_USER,
+		.scope		= MTD_API_SCOPE_SA,
+	},
 
 	[MTD_EP_API_VAT] = {
 		.api_version	= "1.0",
@@ -1553,6 +1559,27 @@ static const struct {
 		.tmpl	= "/individuals/business/self-employment/{nino}/{businessId}/cumulative/{taxYear}",
 		.method	= M_GET,
 		.api	= MTD_EP_API_SEB,
+	},
+
+	/* Supplementary Information */
+	[MTD_API_EP_SI_AMEND] = {
+		.epstr	= "MTD_API_EP_SI_AMEND",
+		.tmpl	= "/individuals/supplementary-information/{nino}/{taxYear}",
+		.method	= M_PUT,
+		.ctype	= CONTENT_TYPE_JSON,
+		.api	= MTD_EP_API_SI,
+	},
+	[MTD_API_EP_SI_GET] = {
+		.epstr	= "MTD_API_EP_SI_GET",
+		.tmpl	= "/individuals/supplementary-information/{nino}/{taxYear}",
+		.method	= M_GET,
+		.api	= MTD_EP_API_SI,
+	},
+	[MTD_API_EP_SI_DELETE] = {
+		.epstr	= "MTD_API_EP_SI_DELETE",
+		.tmpl	= "/individuals/supplementary-information/{nino}/{taxYear}",
+		.method	= M_DELETE,
+		.api	= MTD_EP_API_SI,
 	},
 
 	/* VAT */

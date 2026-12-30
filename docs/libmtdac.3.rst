@@ -126,6 +126,10 @@ Self-Employment Business 5.0
 
 https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/5.0/oas/page
 
+Supplementary Information 1.0
+
+https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/supplementary-information-api/1.0/oas/page
+
 VAT 1.0
 
 https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0/oas/page

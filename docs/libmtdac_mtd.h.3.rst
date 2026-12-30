@@ -268,6 +268,7 @@ Errors (HMRC)
           MTD_HMRC_ERR_FORMAT_STRING,
           MTD_HMRC_ERR_FORMAT_SUBMISSION_ID,
           MTD_HMRC_ERR_FORMAT_SUBMITTED_ON,
+          MTD_HMRC_ERR_FORMAT_SUPPLEMENTARY_INFORMATION,
           MTD_HMRC_ERR_FORMAT_TAX_SOURCE,
           MTD_HMRC_ERR_FORMAT_TAX_YEAR,
           MTD_HMRC_ERR_FORMAT_TO_DATE,
@@ -572,6 +573,7 @@ MTD API Endpoints
           MTD_EP_API_SAASS,       /* Self Assessment Assist */
           MTD_EP_API_SAID,        /* Self Assessment Individual Details */
           MTD_EP_API_SEB,         /* Self Employment Business */
+          MTD_EP_API_SI,          /* Supplementary Information */
 
           MTD_EP_API_VAT,         /* VAT */
 
@@ -865,6 +867,11 @@ MTD API Endpoints
           /* Self-Employment Cumulative Period Summary */
           MTD_API_EP_SEB_SECPS_AMEND,
           MTD_API_EP_SEB_SECPS_GET,
+
+          /* Supplementary Information */
+          MTD_API_EP_SI_AMEND,
+          MTD_API_EP_SI_GET,
+          MTD_API_EP_SI_DELETE,
 
           /* VAT */
           MTD_API_EP_VAT_LIST_OBLIGATIONS,
