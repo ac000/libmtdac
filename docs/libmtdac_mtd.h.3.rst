@@ -242,6 +242,11 @@ Errors (HMRC)
           MTD_HMRC_ERR_FORMAT_NAME_OF_SHIP,
           MTD_HMRC_ERR_FORMAT_NATURE_OF_TRADE,
           MTD_HMRC_ERR_FORMAT_NINO,
+          MTD_HMRC_ERR_FORMAT_ONLY_OPEN_ITEMS,
+          MTD_HMRC_ERR_FORMAT_PARTNERSHIP_UTR,
+          MTD_HMRC_ERR_FORMAT_PARTNERSHIP_NAME,
+          MTD_HMRC_ERR_FORMAT_PAYMENT_LOT,
+          MTD_HMRC_ERR_FORMAT_PAYMENT_LOT_ITEM,
           MTD_HMRC_ERR_FORMAT_PAYROLL_ID,
           MTD_HMRC_ERR_FORMAT_PENSION_SCHEME_TAX_REFERENCE,
           MTD_HMRC_ERR_FORMAT_PERIOD_ID,
@@ -272,6 +277,7 @@ Errors (HMRC)
           MTD_HMRC_ERR_FORMAT_TAX_SOURCE,
           MTD_HMRC_ERR_FORMAT_TAX_YEAR,
           MTD_HMRC_ERR_FORMAT_TO_DATE,
+          MTD_HMRC_ERR_FORMAT_TRADE_DESCRIPTION,
           MTD_HMRC_ERR_FORMAT_TRANSACTION_ID,
           MTD_HMRC_ERR_FORMAT_TYPE_OF_BUSINESS,
           MTD_HMRC_ERR_FORMAT_TYPE_OF_LOSS,
@@ -354,6 +360,7 @@ Errors (HMRC)
           MTD_HMRC_ERR_RULE_DUPLICATE_ID_NOT_ALLOWED,
           MTD_HMRC_ERR_RULE_DUPLICATE_PERIOD,
           MTD_HMRC_ERR_RULE_DUPLICATE_SUBMISSION,
+          MTD_HMRC_ERR_RULE_DUPLICATE_TRADE_DESCRIPTION,
           MTD_HMRC_ERR_RULE_DUPLICATED_PPD_SUBMISSION_ID,
           MTD_HMRC_ERR_RULE_EARLY_DATA_SUBMISSION_NOT_ACCEPTED,
           MTD_HMRC_ERR_RULE_ELECTION_PERIOD_NOT_EXPIRED,
@@ -388,6 +395,7 @@ Errors (HMRC)
           MTD_HMRC_ERR_RULE_MISALIGNED_PERIOD,
           MTD_HMRC_ERR_RULE_MISSING_CLOSE_COMPANY,
           MTD_HMRC_ERR_RULE_MISSING_CLOSE_COMPANY_DETAILS,
+          MTD_HMRC_ERR_RULE_MISSING_PARTNERSHIP_TRADES_DETAILS,
           MTD_HMRC_ERR_RULE_MISSING_PREFERENCE_ORDER,
           MTD_HMRC_ERR_RULE_MISSING_SUBMISSION_DATES,
           MTD_HMRC_ERR_RULE_NO_ACCOUNTING_DATE_FOUND,
@@ -561,6 +569,7 @@ MTD API Endpoints
           MTD_EP_API_IIPI,        /* Individuals Insurance Policies Income */
           MTD_EP_API_IL,          /* Individuals Losses */
           MTD_EP_API_IOI,         /* Individuals Other Income */
+          MTD_EP_API_IPAI,        /* Individuals Partner Income */
           MTD_EP_API_IPI,         /* Individuals Pensions Income */
           MTD_EP_API_IR,          /* Individuals Reliefs */
           MTD_EP_API_ISB,         /* Individuals Savings Income */
@@ -728,6 +737,12 @@ MTD API Endpoints
           MTD_API_EP_IOI_GET,
           MTD_API_EP_IOI_AMEND,
           MTD_API_EP_IOI_DELETE,
+
+          /* Individuals Partner Income */
+          MTD_API_EP_IPAI_LIST,
+          MTD_API_EP_IPAI_AMEND,
+          MTD_API_EP_IPAI_GET,
+          MTD_API_EP_IPAI_DELETE,
 
           /* Individuals Pensions Income */
           MTD_API_EP_IPI_GET,

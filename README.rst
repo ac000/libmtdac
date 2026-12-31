@@ -39,6 +39,7 @@ API							Version
 `Individuals Insurance Policies Income`_		2.0
 `Individuals Losses`_					7.0
 `Individuals Other Income`_				3.0
+`Individuals Partner Income`_				1.0
 `Individuals Pensions Income`_				2.0
 `Individuals Reliefs`_					3.0
 `Individuals Savings Income`_				2.0
@@ -75,6 +76,7 @@ API							Version
 .. _Individuals Insurance Policies Income: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-insurance-policies-income-api/2.0/oas/page
 .. _Individuals Losses: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/7.0/oas/page
 .. _Individuals Other Income: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-other-income-api/2.0/oas/page
+.. _Individuals Partner Income: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-partner-income-api/1.0/oas/page
 .. _Individuals Pensions Income: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-pensions-income-api/2.0/oas/page
 .. _Individuals Reliefs: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-reliefs-api/3.0/oas/page
 .. _Individuals Savings Income: https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-savings-income-api/2.0/oas/page

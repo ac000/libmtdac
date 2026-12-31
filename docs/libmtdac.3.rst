@@ -78,6 +78,10 @@ Individuals Other Income 3.0
 
 https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-other-income-api/3.0/oas/page
 
+Individuals Partner Income 1.0
+
+https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-partner-income-api/1.0/oas/page
+
 Individuals Pensions Income 2.0
 
 https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-pensions-income-api/2.0/oas/page

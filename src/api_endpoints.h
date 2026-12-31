@@ -120,6 +120,12 @@ static const struct api_def_val {
 		.authz		= AUTHZ_USER,
 		.scope		= MTD_API_SCOPE_SA,
 	},
+	[MTD_EP_API_IPAI] = {
+		.api_version	= "1.0",
+		.name		= "Individuals Partner Income",
+		.authz		= AUTHZ_USER,
+		.scope		= MTD_API_SCOPE_SA,
+	},
 	[MTD_EP_API_IPI] = {
 		.api_version	= "2.0",
 		.name		= "Individuals Pensions Income",
@@ -905,6 +911,33 @@ static const struct {
 		.tmpl	= "/individuals/other-income/{nino}/{taxYear}",
 		.method	= M_DELETE,
 		.api	= MTD_EP_API_IOI,
+	},
+
+	/* Individuals Partner Income */
+	[MTD_API_EP_IPAI_LIST] = {
+		.epstr	= "MTD_API_EP_IPAI_LIST",
+		.tmpl	= "/individuals/partner-income/{nino}/{taxYear}/partnership",
+		.method	= M_GET,
+		.api	= MTD_EP_API_IPAI
+	},
+	[MTD_API_EP_IPAI_AMEND] = {
+		.epstr	= "MTD_API_EP_IPAI_AMEND",
+		.tmpl	= "/individuals/partner-income/{nino}/{taxYear}/partnership",
+		.method	= M_PUT,
+		.ctype	= CONTENT_TYPE_JSON,
+		.api	= MTD_EP_API_IPAI,
+	},
+	[MTD_API_EP_IPAI_GET] = {
+		.epstr	= "MTD_API_EP_IPAI_GET",
+		.tmpl	= "/individuals/partner-income/{nino}/{taxYear}/partnership/{partnershipUtr}",
+		.method	= M_GET,
+		.api	= MTD_EP_API_IPAI,
+	},
+	[MTD_API_EP_IPAI_DELETE] = {
+	       .epstr	= "MTD_API_EP_IPAI_DELETE",
+	       .tmpl	= "/individuals/partner-income/{nino}/{taxYear}/partnership/{partnershipUtr}",
+	       .method	= M_DELETE,
+	       .api	= MTD_EP_API_IPAI,
 	},
 
 	/* Individuals Pensions Income */
