@@ -111,3 +111,17 @@ jobs:
         run: |
           git config --global --add safe.directory /__w/libmtdac/libmtdac
           CFLAGS=-Werror make libmtdac hdrchk CC=${{ matrix.compiler }} V=1
+
+  # FreeBSD
+  freebsd:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run on FreeBSD
+        uses: vmactions/freebsd-vm@v1
+        with:
+          usesh: true
+          prepare: |
+            pkg install -y bash gmake jansson curl libuuid
+          run: |
+            .ci/freebsd-clang-build.sh
