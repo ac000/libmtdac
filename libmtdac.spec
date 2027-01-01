@@ -1,5 +1,5 @@
 Name:		libmtdac
-Version:	1.7.0
+Version:	1.8.0
 Release:	1%{?dist}
 Summary:	Library to interface with HMRC MTD API
 
@@ -51,6 +51,13 @@ rm -rf $RPM_BUILD_ROOT
 
 
 %changelog
+
+* Fri Jan 01 2027 Andrew Clayton <ac@sigsegv.uk> - 1.8.0-1
+- Update to version 7.0 of 'Individuals Losses' API
+- Update to version 9.0 of 'Individual Calculations' API
+- Update to version 3.0 of 'Individuals Other Income' API
+- Add support for the Supplementary Information API
+- Add support for the Individuals Partner Income API
 
 * Thu Jun 18 2026 Andrew Clayton <ac@sigsegv.uk> - 1.7.0-1
 - Adjust the SOVER to MAJOR.MINOR
